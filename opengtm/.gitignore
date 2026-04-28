@@ -14,3 +14,10 @@ build/
 /tmp/opengtm-*
 .DS_Store
 *.pyc
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+virtualenv/
